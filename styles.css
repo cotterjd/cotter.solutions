@@ -271,8 +271,38 @@ body {
 .packages-subtitle {
     text-align: center;
     font-size: 1.2rem;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
     color: #64748b;
+}
+
+.discount-info {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.discount-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    background: white;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+    color: #1e293b;
+}
+
+.discount-item i {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
+.discount-item strong {
+    color: var(--primary-color);
+    font-weight: 700;
 }
 
 .packages-grid {
@@ -632,6 +662,12 @@ body {
 
     .services-grid {
         grid-template-columns: 1fr;
+    }
+
+    .discount-info {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
     }
 
     .packages-grid {
